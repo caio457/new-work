@@ -10,7 +10,7 @@ int main() {
     scanf("%f", &raio);
 
     // Calculando a área
-    area = 3.14159 * raio * raio;
+    area = 3.14159 * raio * raio; // pow (r,2)
 
     // Calculando o comprimento da borda
     comprimento = 2 * 3,14159 * raio;
@@ -65,7 +65,7 @@ int main() {
     printf("Digite a leitura do sensor B: ");
     scanf("%f", &B);
 
-    C = (A - B) * (A - B);
+    C = (A - B) * (A - B); // poe (a-b,2)
     D = (A * A) - (B * B);
 
     printf("\n Resultado\n");
