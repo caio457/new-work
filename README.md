@@ -76,5 +76,85 @@ int main() {
 }
 
 
+Q1 AULA 05 
 
+#include <stdio.h>
+#include <locale.h>
+
+int main (){
+
+int prato , sobremesa , bebida , refeicao , calprato , calsobremesa , calbebida ; 
+
+printf("digite seu prato : ");
+scanf("%d" , &prato);
+printf ("digite sua sobremesa : \n");
+scanf("%d" , &sobremesa);
+printf("digite sua bebida  : \n");
+scanf("%d" , &bebida);
+
+if(prato == 1)
+{
+calprato= 180;
+	
+}	
+if (prato == 2 )
+{
+	calprato = 230  ;
+}	
+if (prato == 3 )
+{
+calprato = 250	;
+}
+if( prato == 4)
+{
+calprato = 350 ;	
+}
+
+
+
+if (sobremesa == 1)
+{
+calsobremesa= 75;
+	
+}	
+ if (sobremesa  == 2 )
+{
+	calsobremesa = 110  ;
+}
+if (sobremesa  == 3 )
+{
+calsobremesa  = 170;	
+}
+if( sobremesa  == 4)
+{
+calsobremesa =200 	;	
+}
+
+
+
+if(bebida == 1)
+{
+calbebida = 20;
+	
+}	
+ if (bebida == 2 )
+{
+	calbebida = 70  ;
+}	
+if (bebida == 3 )
+{
+calbebida = 100	;
+}
+if( prato == 4)
+{
+calbebida	= 65;	
+}
+	
+	
+printf("somas da calorias: %.d\n",  calprato + calsobremesa + calbebida);
+	
+	
+return 0 ;	
+
+}	
 
